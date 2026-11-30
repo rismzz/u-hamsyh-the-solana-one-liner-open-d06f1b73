@@ -21,7 +21,7 @@ Ide: menamai hal nyata yang dikerjakan jaringan itu sendiri — memindahkan uang
 ## Repo & commit
 
 - Repo: https://github.com/rismzz/u-hamsyh-the-solana-one-liner-open-d06f1b73 (PUBLIC)
-- Commit final: PLACEHOLDER_SHA (commit yang menambahkan STATUS.md; remote HEAD setelah commit ini)
+- Commit final: 100ec1206d26d28ba74620ecd729ab2dcf9ebff8 (commit yang menambahkan STATUS.md; remote HEAD setelah commit ini)
 - `.makefun/owner.json` sudah ada: {"wallet":"GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux"}
 - README mengikuti template resmi (3 badge live make.fun + footer referral `?ref=aa4mcy45`); LICENSE MIT dengan baris SPDX.
 - About repo terverifikasi: homepage https://make.fun/bounty/u-hamsyh-the-solana-one-liner-open-d06f1b73 + topic makefun.
